@@ -1,0 +1,14 @@
+# secrets: never commit these
+.env
+.env.*
+*.pem
+*.key
+service_role*
+secrets*
+
+# tools and noise
+node_modules/
+.vercel/
+.DS_Store
+*.log
+supabase/.temp/

@@ -1,0 +1,13 @@
+{
+  "name": "b14-hub-orders",
+  "version": "0.1.0",
+  "private": true,
+  "description": "B14 Hub order page for farm produce: customers order, farmers update stock, admin tracks orders.",
+  "scripts": {
+    "test": "node tests/app.test.js",
+    "start": "python3 -m http.server 8080 --directory public"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
